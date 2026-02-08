@@ -1,0 +1,317 @@
+/*************** Reset *********************/
+* {
+  margin: auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  background-color: #dab0b2;
+  font-family: "Funnel Display", sans-serif;
+}
+.pro {
+  margin: auto;
+  padding: 50px;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.tbmbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.wbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 700px;
+  height: 600px;
+  display: block;
+}
+
+.icbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+.keyboardbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 300px;
+  display: block;
+}
+
+.codebillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 400px;
+  display: block;
+}
+
+.macbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.mcbillede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.mac2billede {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.kompo1 {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 400px;
+  display: block;
+}
+
+.kompo2 {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.kompo3 {
+  margin: 60px;
+  padding: 50px;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.kompo4 {
+  margin: 60px;
+  padding: 50px;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.kompo5 {
+  margin: 60px;
+  padding: 50px;
+  box-sizing: border-box;
+
+  max-width: 100%;
+  height: 600px;
+  display: block;
+}
+
+.kompo6 {
+  margin: 60px;
+  padding: 0;
+  box-sizing: border-box;
+
+  max-width: 800px;
+  height: 400px;
+  display: block;
+}
+/*************** fonts ********************/
+
+.orbitron {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.funnel-display {
+  font-family: "Funnel Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*************** farver ********************/
+
+.color1 {
+  color: #383041;
+}
+.color2 {
+  color: #dab0b2;
+}
+
+.color3 {
+  color: #dc5f46;
+}
+.color4 {
+  color: #4a4f2a;
+}
+
+.forsideoverskrift {
+  color: #4a4f2a;
+  font-size: 3rem;
+  font-family: "Orbitron", sans-serif;
+}
+
+.p1 {
+  font-size: 20px;
+  font-family: "Funnel Display", sans-serif;
+}
+
+.overskrift2 {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+.p2forside {
+  font-size: 17px;
+  font-family: "Funnel Display", sans-serif;
+}
+
+.overskriftmc {
+  font-size: 3rem;
+  color: #4a4f2a;
+  font-family: "Orbitron", sans-serif;
+}
+.skrift2 {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+.underskrift2 {
+  font-size: 1.4rem;
+  font-family: "Funnel Display", sans-serif;
+}
+.skrift3 {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+.underskrift3 {
+  font-size: 1.4rem;
+  font-family: "Funnel Display", sans-serif;
+}
+
+.opsoverskrift {
+  font-size: 3rem;
+  color: #4a4f2a;
+  font-family: "Orbitron", sans-serif;
+}
+
+.macoverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.windowsoverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.tbmboverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.komponentoverskrift {
+  font-size: 3rem;
+  color: #4a4f2a;
+  font-family: "Orbitron", sans-serif;
+}
+.vkompooverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.kølingoverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.luftoverskrift {
+  font-size: 1.4rem;
+  color: #dc5f46;
+  font-family: "Orbitron", sans-serif;
+}
+
+.vandoverskrift {
+  font-size: 1.4rem;
+  color: #dc5f46;
+  font-family: "Orbitron", sans-serif;
+}
+
+.mboverskrift {
+  font-size: 1.4rem;
+  color: #dc5f46;
+  font-family: "Orbitron", sans-serif;
+}
+
+.gallerioverskrift {
+  font-size: 3rem;
+  color: #4a4f2a;
+  font-family: "Orbitron", sans-serif;
+}
+.udseendeoverskrift {
+  font-size: 2rem;
+  color: #383041;
+  font-family: "Orbitron", sans-serif;
+}
+
+.pdretvildt {
+  font-size: 20px;
+  font-family: "Funnel Display", sans-serif;
+}
+footer {
+  font-size: 1.4rem;
+  font-style: oblique;
+}
